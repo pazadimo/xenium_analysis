@@ -1,0 +1,2 @@
+Gene_set,Term,Overlap,P-value,Adjusted P-value,Old P-value,Old Adjusted P-value,Odds Ratio,Combined Score,Genes
+MSigDB_Hallmark_2020,Xenobiotic Metabolism,1/200,0.0199003457594268,0.0199003457594268,0,0,99.4924623115578,389.71378290682054,NDRG2

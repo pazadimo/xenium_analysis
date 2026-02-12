@@ -1,0 +1,2 @@
+Gene_set,Term,Overlap,P-value,Adjusted P-value,Old P-value,Old Adjusted P-value,Odds Ratio,Combined Score,Genes
+MSigDB_Hallmark_2020,IL-2/STAT5 Signaling,1/199,0.0295552573032523,0.0295552573032523,0,0,49.99747474747475,176.0657892808416,PENK

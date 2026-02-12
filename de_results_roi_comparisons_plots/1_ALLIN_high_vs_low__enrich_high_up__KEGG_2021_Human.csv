@@ -1,0 +1,3 @@
+Gene_set,Term,Overlap,P-value,Adjusted P-value,Old P-value,Old Adjusted P-value,Odds Ratio,Combined Score,Genes
+KEGG_2021_Human,Primary bile acid biosynthesis,1/17,0.0025479169262706,0.0050958338525412,0,0,624.40625,3729.2533063250903,AMACR
+KEGG_2021_Human,Peroxisome,1/82,0.012250133655514,0.012250133655514,0,0,122.93827160493828,541.2011251833146,AMACR

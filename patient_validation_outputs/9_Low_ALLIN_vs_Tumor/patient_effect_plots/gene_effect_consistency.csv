@@ -1,0 +1,3 @@
+gene,direction,effect_consistency,effect_consistency_type
+ANXA8,A_up,0.8571428571428571,fraction_patients_consistent
+NDRG2,A_up,1.0,fraction_patients_consistent

@@ -1,0 +1,5 @@
+gene,direction,effect_consistency,effect_consistency_type
+TMEM45B,high_up,1.0,fraction_pairs_consistent
+TSPAN13,high_up,1.0,fraction_pairs_consistent
+NLRP2,high_up,1.0,fraction_pairs_consistent
+TNFRSF13B,low_up,0.6666666666666666,fraction_pairs_consistent

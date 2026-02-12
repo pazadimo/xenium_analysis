@@ -1,0 +1,4 @@
+gene,log2FoldChange,padj,direction,effect_consistency,effect_consistency_type,pct_significant,pct_same_sign,n_runs,core,in_core_signature
+AMACR,2.8256959007097806,0.0033869527203471,high_up,0.8571428571428571,fraction_pairs_consistent,0.9285714285714286,1.0,14,True,True
+ABTB2,-0.9339049654817496,0.0164819633479922,low_up,1.0,fraction_pairs_consistent,0.5714285714285714,1.0,14,False,False
+PENK,-3.190014349758082,0.0285097665893515,low_up,0.8979591836734694,fraction_pairs_consistent,0.42857142857142855,1.0,14,False,False

@@ -1,0 +1,5 @@
+gene,log2FoldChange,padj,direction,effect_consistency,effect_consistency_type,pct_significant,pct_same_sign,n_runs,core,in_core_signature
+TMEM45B,5.251700994817302,0.047303130816208,high_up,1.0,fraction_pairs_consistent,0.3333333333333333,1.0,9,False,False
+TSPAN13,2.63313726784676,0.047303130816208,high_up,1.0,fraction_pairs_consistent,0.3333333333333333,1.0,9,False,False
+TNFRSF13B,-4.991531666307804,0.047303130816208,low_up,0.6666666666666666,fraction_pairs_consistent,0.3333333333333333,1.0,9,False,False
+NLRP2,4.776450487224402,0.049114378859863,high_up,1.0,fraction_pairs_consistent,0.4444444444444444,1.0,9,False,False

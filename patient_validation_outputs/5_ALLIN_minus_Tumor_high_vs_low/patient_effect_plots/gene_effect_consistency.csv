@@ -1,0 +1,4 @@
+gene,direction,effect_consistency,effect_consistency_type
+AMACR,high_up,0.8571428571428571,fraction_pairs_consistent
+ABTB2,low_up,1.0,fraction_pairs_consistent
+PENK,low_up,0.8979591836734694,fraction_pairs_consistent

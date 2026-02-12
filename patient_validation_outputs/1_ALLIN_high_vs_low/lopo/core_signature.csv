@@ -1,0 +1,3 @@
+gene,pct_significant,pct_same_sign,n_runs,log2FoldChange,padj,core
+AMACR,1.0,1.0,14,4.984146920663713,3.934763610325512e-08,True
+PCA3,1.0,1.0,14,4.340956278216361,6.076887464509321e-06,True

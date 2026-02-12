@@ -1,0 +1,4 @@
+Gene_set,Term,Overlap,P-value,Adjusted P-value,Old P-value,Old Adjusted P-value,Odds Ratio,Combined Score,Genes
+KEGG_2021_Human,Primary immunodeficiency,1/38,0.001899964429635,0.0035999375351982,0,0,19962.0,125080.29732025368,TNFRSF13B
+KEGG_2021_Human,Intestinal immune network for IgA production,1/48,0.0023999583567988,0.0035999375351982,0,0,19952.0,120356.5272753826,TNFRSF13B
+KEGG_2021_Human,Cytokine-cytokine receptor interaction,1/295,0.0147498749536506,0.0147498749536506,0,0,19705.0,83086.53988020132,TNFRSF13B

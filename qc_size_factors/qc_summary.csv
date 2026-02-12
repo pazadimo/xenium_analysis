@@ -1,0 +1,6 @@
+scenario,mode,n_patients,n_outliers,outliers,min_sf,max_sf
+1_ALLIN_high_vs_low,allin,14,1,US08-2235,0.02400327697484567,2.092409022330976
+2_Tumor_high_vs_low,tumor,14,2,VS12-26910;VS13-5105,0.08407843805077768,5.146088261996692
+3_Union_ALLIN_Tumor_high_vs_low,union_allin_tumor,14,0,,0.12389180814813916,2.250841113464746
+4_Overlap_ALLIN_Tumor_high_vs_low,overlap_allin_tumor,9,1,VS12-26910,0.006728053861433044,4.0419072410286985
+5_ALLIN_minus_Tumor_high_vs_low,allin_minus_tumor,14,0,,0.03741755410821694,2.7927061410899356

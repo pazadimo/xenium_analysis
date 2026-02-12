@@ -1,0 +1,7 @@
+gene,log2FoldChange,padj,direction,effect_consistency,effect_consistency_type,pct_significant,pct_same_sign,n_runs,core,in_core_signature
+AMACR,4.984146920663713,3.934763610325512e-08,high_up,0.9591836734693876,fraction_pairs_consistent,1.0,1.0,14,True,True
+PCA3,4.340956278216361,6.076887464509321e-06,high_up,0.979591836734694,fraction_pairs_consistent,1.0,1.0,14,True,True
+LASP1,-0.4651660111563581,0.0167765962084717,low_up,0.9183673469387756,fraction_pairs_consistent,0.5714285714285714,1.0,14,False,False
+PRNCR1,1.796530739749671,0.0287180261351062,high_up,0.9591836734693876,fraction_pairs_consistent,0.5714285714285714,1.0,14,False,False
+BCORL1,-0.6930667072626965,0.0452523490054968,low_up,0.979591836734694,fraction_pairs_consistent,0.35714285714285715,1.0,14,False,False
+PENK,-2.9680849003727334,0.0452523490054968,low_up,0.9387755102040816,fraction_pairs_consistent,0.5,1.0,14,False,False
